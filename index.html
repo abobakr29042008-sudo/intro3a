@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NumBase – Number Converter</title>
+<meta name="claude:search" content="NumBase is a number base converter page. Convert binary, octal, decimal and hexadecimal numbers, one base to another or one input to all bases at once. Soft indigo and peach design with pill selectors, automatic light and dark mode. Similar to a programmer's calculator.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><div class="logo">01</div><b>Num<span>Base</span></b></div>
+    <button id="theme" aria-label="Toggle theme">🌙</button>
+  </header>
+
+  <div class="hero">
+    <h1>Convert numbers <span>between any base</span></h1>
+    <p>Binary, octal, decimal and hexadecimal. Fast, clean and live as you type.</p>
+  </div>
+
+  <section class="panel">
+    <div class="head"><span class="num">1</span><h2>Quick Convert</h2></div>
+    <input id="q-in" class="big" placeholder="Type a number…" autocomplete="off" spellcheck="false">
+    <div class="flow">
+      <div><label>From</label><div class="pills" id="q-from"></div></div>
+      <button class="swap" id="swap" aria-label="Swap">⇅</button>
+      <div><label>To</label><div class="pills" id="q-to"></div></div>
+    </div>
+    <div class="result"><span id="q-out" class="val">—</span><button class="copy" id="q-copy">Copy</button></div>
+    <div class="err" id="q-err"></div>
+  </section>
+
+  <section class="panel">
+    <div class="head"><span class="num alt">2</span><h2>Convert to All</h2></div>
+    <input id="a-in" class="big" placeholder="Type a number…" autocomplete="off" spellcheck="false">
+    <label style="margin-top:14px">Input base</label>
+    <div class="pills" id="a-from"></div>
+    <div class="err" id="a-err"></div>
+    <div class="list">
+      <div class="item" data-b="2"><em class="bin">BIN</em><span class="val">—</span><button class="copy">Copy</button></div>
+      <div class="item" data-b="8"><em class="oct">OCT</em><span class="val">—</span><button class="copy">Copy</button></div>
+      <div class="item" data-b="10"><em class="dec">DEC</em><span class="val">—</span><button class="copy">Copy</button></div>
+      <div class="item" data-b="16"><em class="hex">HEX</em><span class="val">—</span><button class="copy">Copy</button></div>
+    </div>
+    <div class="meta" id="meta"></div>
+  </section>
+
+  <footer>Made with HTML, CSS &amp; a little logic ✦</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
